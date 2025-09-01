@@ -1,0 +1,65 @@
+<html>
+    <head>
+        <title> Weather App </title>
+        <link rel="stylesheet" href="weatherapp.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    </head>
+    <body>
+        <section class="container">
+            <!-- input field search -->
+            <div class="weather_header">
+                <form class="location_search">
+                    <i class="fa-solid fa-magnifying-glass" style:color="white"></i>
+                    <input type="text" placeholder="Enter city name" class="cityInput">
+                </form>
+            </div>
+            <!-- weather display -->
+            <div class="main">
+                <h1 class = "city"></h1>
+                <h5 class="ctime"></h5>
+                <div>
+                    <p class="weather_forecast"></p>
+                    <div class="weather_icon">
+                </div>
+                <p class="weather_temp"></p>    
+            </div>
+            <div class="minmax">
+                <p class="temp_min"></p>
+                <p class="temp_max"></p>
+            </div>
+        
+        </div>
+        <section class="weather_details">
+            <div class="weather_card">
+                <i class="fa-solid fa-droplet"></i>
+                <div>
+                    <p>feels like</p>
+                    <p class="feels_like"></p>
+            </div>
+            </div>
+            <div class="humidity_card">
+                <i class="fa-solid fa-water"></i>
+                <div>
+                    <p>humidity</p>
+                    <p class="humidity"></p>
+                </div>
+            </div>
+            <div class="wind_card">
+                <i class="fa-solid fa-wind"></i>
+                <div>
+                    <p>wind</p>
+                    <p class="wind"></p>
+                </div>
+            </div>
+            <div class="pressure_card">
+                <i class="fa-solid fa-gauge-high"></i>
+                <div>
+                    <p>pressure</p>
+                    <p class="pressure"></p>
+                </div>
+            </div>
+            </section>
+        </section>
+        <script src="weatherapp.js"></script>
+    </body>
+</html>
